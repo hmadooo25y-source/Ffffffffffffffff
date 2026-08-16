@@ -1,0 +1,5 @@
+2030 — GitHub Pages upload
+All project files are intentionally in the repository root.
+No assets/ or fonts/ folders are required.
+Static reference check: PASS
+Files: 224
